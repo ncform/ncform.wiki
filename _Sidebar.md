@@ -3,3 +3,5 @@
     - [How to choose a open source project that generate forms from a JSON schema](https://github.com/ncform/ncform/wiki/How-to-choose-a-open-source-project-that-generate-forms-from-a-JSON-schema)
     - [Develop a form in one minute](https://github.com/ncform/ncform/wiki/Develop-a-form-in-one-minute)
   - 中文
+    - [让前端小姐姐愉快地开发表单](https://github.com/ncform/ncform/wiki/%E8%AE%A9%E5%89%8D%E7%AB%AF%E5%B0%8F%E5%A7%90%E5%A7%90%E6%84%89%E5%BF%AB%E5%9C%B0%E5%BC%80%E5%8F%91%E8%A1%A8%E5%8D%95)
+    - [一分钟能做什么？也许能开发一个表单哦](https://github.com/ncform/ncform/wiki/%E4%B8%80%E5%88%86%E9%92%9F%E8%83%BD%E5%81%9A%E4%BB%80%E4%B9%88%EF%BC%9F%E4%B9%9F%E8%AE%B8%E8%83%BD%E5%BC%80%E5%8F%91%E4%B8%80%E4%B8%AA%E8%A1%A8%E5%8D%95%E5%93%A6)
