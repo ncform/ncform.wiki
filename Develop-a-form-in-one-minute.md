@@ -1,5 +1,5 @@
 
-The previous article "[How to choose a open source project that generate forms from a JSON schema](https://forum.vuejs.org/t/how-to-choose-a-open-source-project-that-generate-forms-from-a-json-schema/57795)" I recommend ncform, today I will talk about how to use ncform for development form fast.    
+The previous article "[How to choose a open source project that generate forms from a JSON schema](https://github.com/ncform/ncform/wiki/How-to-choose-a-open-source-project-that-generate-forms-from-a-JSON-schema)" I recommend ncform, today I will talk about how to use ncform for development form fast.    
 <(￣︶￣)>。
 
 The form is actually a visual description of a data, presented to the user in a friendly way, to achieve the purpose of collecting information filled by the user.
