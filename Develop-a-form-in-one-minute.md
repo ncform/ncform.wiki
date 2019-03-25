@@ -1,4 +1,6 @@
 
+![image](http://upload-images.jianshu.io/upload_images/2195795-fe69d968e77801c2?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+
 The previous article "[How to choose a open source project that generate forms from a JSON schema](https://github.com/ncform/ncform/wiki/How-to-choose-a-open-source-project-that-generate-forms-from-a-JSON-schema)" I recommend ncform, today I will talk about how to use ncform for development form fast.    
 <(￣︶￣)>。
 
