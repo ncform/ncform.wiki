@@ -1,4 +1,4 @@
-![banner](https://user-gold-cdn.xitu.io/2019/3/3/16943deeb66bcd43?w=700&h=692&f=png&s=139107)
+![banner](https://camo.githubusercontent.com/61e8fdd594cf9b4018f703ae72a2d15c47f7dcc5/68747470733a2f2f757365722d676f6c642d63646e2e786974752e696f2f323031392f332f332f313639343364656562363662636434333f773d37303026683d36393226663d706e6726733d313339313037)
 
 Sarah: "There are a lot of forms for new business system to be developed. Is there a solution that make me to do this task efficiently and happily?"
 
@@ -26,7 +26,7 @@ This is essential, no documentation, who dares to use it?
  
 It's best to have a super-intuitive, super-image, super-convenient way to show most or all of the features, which might be like this:
 
-![image](https://user-gold-cdn.xitu.io/2019/3/3/16943abe4f959bac?w=971&h=524&f=gif&s=349703)
+![image](https://camo.githubusercontent.com/cade31f6a1dc4d410e66195f009616bea656266e/68747470733a2f2f757365722d676f6c642d63646e2e786974752e696f2f323031392f332f332f313639343361626534663935396261633f773d39373126683d35323426663d67696626733d333439373033)
 
 **3. Out Of The Box**
 
@@ -34,11 +34,11 @@ It is best to come with a set of commonly used form controls and validation rule
 
 For example, the following components are often used:
 
-![image](https://user-gold-cdn.xitu.io/2019/3/3/169433c41da39d40?w=218&h=298&f=gif&s=56474)
+![image](https://camo.githubusercontent.com/e92d62c708d02f6245f56cde6624c1d19fa0cf25/68747470733a2f2f757365722d676f6c642d63646e2e786974752e696f2f323031392f332f332f313639343333633431646133396434303f773d32313826683d32393826663d67696626733d3536343734)
 
 For example, the following verification rules are often used:
 
-![image](https://user-gold-cdn.xitu.io/2019/3/3/169433c41f7d5cf9?w=695&h=359&f=png&s=93622)
+![image](https://camo.githubusercontent.com/526f7e26bb3fc4c72fa6ff87906913140d1a4b8b/68747470733a2f2f757365722d676f6c642d63646e2e786974752e696f2f323031392f332f332f313639343333633431663764356366393f773d36393526683d33353926663d706e6726733d3933363232)
 
 **4. Expansion Ability**
 
@@ -84,21 +84,26 @@ The form controls are not independent, they interact with each other
 Here are some representative scenes：
 
 - "Agree to continue" type
-![image](https://user-gold-cdn.xitu.io/2019/3/3/16943b249d93c1c7?w=540&h=275&f=gif&s=26353)
 
-![image](https://user-gold-cdn.xitu.io/2019/3/3/16943b71f5ce0923?w=769&h=286&f=gif&s=43103)
+![image](https://camo.githubusercontent.com/1623f7842ce93e35ed9279f156b7af1be6af7c64/68747470733a2f2f757365722d676f6c642d63646e2e786974752e696f2f323031392f332f332f313639343362323439643933633163373f773d35343026683d32373526663d67696626733d3236333533)
+
+![image](https://camo.githubusercontent.com/65f9cd618b4716699ce4e3f2b2024c5be3eaee3c/68747470733a2f2f757365722d676f6c642d63646e2e786974752e696f2f323031392f332f332f313639343362373166356365303932333f773d37363926683d32383626663d67696626733d3433313033)
 
 - "City Selector" type
-![image](https://user-gold-cdn.xitu.io/2019/3/3/16943b8f8292baf9?w=456&h=173&f=gif&s=78443)
+
+![image](https://camo.githubusercontent.com/8b7dc984636e9ca983a2b28dfb8520c145a0847c/68747470733a2f2f757365722d676f6c642d63646e2e786974752e696f2f323031392f332f332f313639343362386638323932626166393f773d34353626683d31373326663d67696626733d3738343433)
 
 - "Required filling in when more than 18 years old" type
-![image](https://user-gold-cdn.xitu.io/2019/3/3/16943cca160441eb?w=430&h=218&f=gif&s=25523)
+
+![image](https://camo.githubusercontent.com/6abcbee48dccb3a61aed715d2080167f073b3e2f/68747470733a2f2f757365722d676f6c642d63646e2e786974752e696f2f323031392f332f332f313639343363636131363034343165623f773d34333026683d32313826663d67696626733d3235353233)
 
 - "Date Comparison" type
-![image](https://user-gold-cdn.xitu.io/2019/3/3/16943d27e9c97c7a?w=441&h=208&f=gif&s=56300)
+
+![image](https://camo.githubusercontent.com/e905ca0bf254159cbfb32170ceb852118f8f40cf/68747470733a2f2f757365722d676f6c642d63646e2e786974752e696f2f323031392f332f332f313639343364323765396339376337613f773d34343126683d32303826663d67696626733d3536333030)
 
 - "Full name autofill" type
-![image](https://user-gold-cdn.xitu.io/2019/3/3/169433c455b2b873?w=432&h=189&f=gif&s=12875)
+
+![image](https://camo.githubusercontent.com/ffb08d35fbe02811b264f95223e59019dd443330/68747470733a2f2f757365722d676f6c642d63646e2e786974752e696f2f323031392f332f332f313639343333633435356232623837333f773d34333226683d31383926663d67696626733d3132383735)
 
 I feel that there are already quite a lot of them. I will not list them one by one.
 
