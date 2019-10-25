@@ -1,6 +1,6 @@
 - Blog
   - English
-    - [How to choose a open source project that generate forms from a JSON schema](https://github.com/ncform/ncform/wiki/How-to-choose-a-open-source-project-that-generate-forms-from-a-JSON-schema)
+    - [How to choose a project that generate forms from a JSON schema](https://github.com/ncform/ncform/wiki/How-to-choose-a-project-that-generate-forms-from-a-JSON-schema)
     - [Develop a form in one minute](https://github.com/ncform/ncform/wiki/Develop-a-form-in-one-minute)
   - 中文
     - [让前端小姐姐愉快地开发表单](https://github.com/ncform/ncform/wiki/%E8%AE%A9%E5%89%8D%E7%AB%AF%E5%B0%8F%E5%A7%90%E5%A7%90%E6%84%89%E5%BF%AB%E5%9C%B0%E5%BC%80%E5%8F%91%E8%A1%A8%E5%8D%95)
